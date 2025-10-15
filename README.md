@@ -7,7 +7,7 @@
   👩‍💻 Passionate about building real-world solutions using emerging technologies <br>
   🎯 Enthusiastic Coder & Creative Thinker <br>
   ⚡ Third Year Computer Science Student <br>
-  🌐 <a href="https://vaishnavi-phad.netlify.app/">Check out my portfolio</a>
+
 </p>
 
 ---
