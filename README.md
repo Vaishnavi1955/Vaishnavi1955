@@ -3,7 +3,7 @@
 <h1 align="center">Hey there 👋, I'm Vaishnavi Phad 😇</h1>
 
 <p align="center">
-  🌱 <b>Full Stack Developer & Backend Enthusiast</b> <br>
+  🌱 <b>Full Stack Developer & Cloud Enthusiast</b> <br>
   👩‍💻 Passionate about building real-world solutions using emerging technologies <br>
   🎯 Enthusiastic Coder & Creative Thinker <br>
   ⚡ Third Year Computer Science Student <br>
